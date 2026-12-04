@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "competitive-seeding"
+version = "0.1.0"
+description = "Value of acquiring customers in a network when the rival reprices: strategic identity, recipient weights and optimal campaigns"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Tian Qiu"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+examples = ["matplotlib"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["competitive_seeding"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
